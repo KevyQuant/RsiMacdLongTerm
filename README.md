@@ -83,6 +83,9 @@ Auditable State & Reproducible Runs: Writing trade events to JSON and computing 
 
 Modular Separation of Concerns: Keeping market data fetching, indicator helpers, and backtrader simulation logic cleanly separated makes it straightforward to swap intervals, test parameter grids, or add unit tests.
 
+
+Quick Start
+
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
