@@ -1,0 +1,59 @@
+Downloading historical hourly data for ETH-USD (Max 730-day window)...
+Starting Portfolio Value: $1,000,000.00
+
+2025-02-28 00:00:00 | [WILDER RSI ARMED] RSI dropped to 28.98 (< 30). Waiting for MACD Cross Up.
+2025-03-18 00:00:00 |  [BUY SIGNAL] Wilder RSI Armed & MACD Cross UP triggered at $1,932.54
+2025-03-19 00:00:00 |  BUY EXECUTED | Price: $1,932.54 | Cost: $96,627.23 | Fee: $115.95
+2025-03-19 00:00:00 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $1,932.54
+2025-04-06 00:00:00 |  [WILDER RSI ARMED] RSI dropped to 28.07 (< 30). Waiting for MACD Cross Up.
+2025-04-07 00:00:00 |  [SELL BLOCKED] MACD cross down met, but price ($1,555.24) is below fee clearance threshold ($1,937.18). Holding position.
+2025-04-15 00:00:00 |  [BUY SIGNAL] Wilder RSI Armed & MACD Cross UP triggered at $1,588.63
+2025-04-16 00:00:00 |  BUY EXECUTED | Price: $1,589.03 | Cost: $79,451.55 | Fee: $95.34
+2025-04-16 00:00:00 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $1,760.79
+2025-05-24 00:00:00 |  [SELL SIGNAL] MACD Cross Down & Price ($2,530.65) >= Required Clearance ($1,765.01)
+2025-05-25 00:00:00 |  SELL EXECUTED | Price: $2,530.89 | Avg Entry Was: $1,760.79 | Revenue: $176,078.78 | Fee: $303.71
+2025-11-04 00:00:00 |  [WILDER RSI ARMED] RSI dropped to 29.55 (< 30). Waiting for MACD Cross Up.
+2025-11-26 00:00:00 |  [BUY SIGNAL] Wilder RSI Armed & MACD Cross UP triggered at $3,027.81
+2025-11-27 00:00:00 |  BUY EXECUTED | Price: $3,027.80 | Cost: $151,389.95 | Fee: $181.67
+2025-11-27 00:00:00 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $3,027.80
+2025-12-18 00:00:00 |  [SELL BLOCKED] MACD cross down met, but price ($2,827.07) is below fee clearance threshold ($3,035.07). Holding position.
+2025-12-26 00:00:00 |  [SELL BLOCKED] MACD cross down met, but price ($2,925.75) is below fee clearance threshold ($3,035.07). Holding position.
+2026-01-21 00:00:00 |  [SELL BLOCKED] MACD cross down met, but price ($2,978.90) is below fee clearance threshold ($3,035.07). Holding position.
+2026-01-31 00:00:00 |  [WILDER RSI ARMED] RSI dropped to 26.63 (< 30). Waiting for MACD Cross Up.
+2026-02-15 00:00:00 |  [BUY SIGNAL] Wilder RSI Armed & MACD Cross UP triggered at $1,966.04
+2026-02-16 00:00:00 |  BUY EXECUTED | Price: $1,965.92 | Cost: $98,296.16 | Fee: $117.96
+2026-02-16 00:00:00 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $2,496.86
+2026-03-27 00:00:00 |  [SELL BLOCKED] MACD cross down met, but price ($1,991.27) is below fee clearance threshold ($2,502.85). Holding position.
+2026-04-25 00:00:00 |  [SELL BLOCKED] MACD cross down met, but price ($2,318.83) is below fee clearance threshold ($2,502.85). Holding position.
+2026-06-02 00:00:00 |  [WILDER RSI ARMED] RSI dropped to 21.97 (< 30). Waiting for MACD Cross Up.
+2026-06-15 00:00:00 |  [BUY SIGNAL] Wilder RSI Armed & MACD Cross UP triggered at $1,794.96
+2026-06-16 00:00:00 |  BUY EXECUTED | Price: $1,794.94 | Cost: $89,746.90 | Fee: $107.70
+2026-06-16 00:00:00 |  [POSITION UPDATE] Total Tranches: 3 | Weighted Avg Entry: $2,262.89
+2026-06-28 00:00:00 |  [SELL BLOCKED] MACD cross down met, but price ($1,570.36) is below fee clearance threshold ($2,268.32). Holding position.
+2026-07-30 00:00:00 |  [SELL BLOCKED] MACD cross down met, but price ($1,917.37) is below fee clearance threshold ($2,268.32). Holding position.
+2026-09-02 00:00:00 |  [SELL SIGNAL] MACD Cross Down & Price ($2,391.50) >= Required Clearance ($2,268.32)
+2026-09-03 00:00:00 |  SELL EXECUTED | Price: $2,391.60 | Avg Entry Was: $2,262.89 | Revenue: $339,433.01 | Fee: $430.49
+2026-11-10 00:00:00 |  [WILDER RSI ARMED] RSI dropped to 29.94 (< 30). Waiting for MACD Cross Up.
+2026-11-27 00:00:00 |  [BUY SIGNAL] Wilder RSI Armed & MACD Cross UP triggered at $1,661.08
+2026-11-28 00:00:00 |  BUY EXECUTED | Price: $1,661.08 | Cost: $83,054.16 | Fee: $99.66
+2026-11-28 00:00:00 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $1,661.08
+2026-11-28 00:00:00 |  [WILDER RSI ARMED] RSI dropped to 27.34 (< 30). Waiting for MACD Cross Up.
+2026-12-06 00:00:00 |  [SELL BLOCKED] MACD cross down met, but price ($1,431.27) is below fee clearance threshold ($1,665.07). Holding position.
+2026-12-10 00:00:00 |  [BUY SIGNAL] Wilder RSI Armed & MACD Cross UP triggered at $1,448.03
+
+==================================================
+=== DETAILED DAILY BACKTEST PERFORMANCE REPORT ===
+==================================================
+Starting Capital:        $1,000,000.00
+Ending Portfolio Value:  $1,084,212.06
+Cumulative Net Profit:   $+84,212.06 (+8.42%)
+--------------------------------------------------
+ Max Drawdown (%):        11.10%
+ Max Drawdown ($):        $121,282.35
+ Sharpe Ratio:            0.858
+--------------------------------------------------
+Total Completed Trades:  3
+Winning Trades:          2
+Losing Trades:           0
+Win Rate:                66.7%
+==================================================
