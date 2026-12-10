@@ -40,5 +40,57 @@ macd-long-term-investment/
 ├── kraken_source.py              # Kraken OHLC fetcher, RSI/MACD helpers & paper ledger
 ├── README.md                     # Strategy documentation
 ├── requirements.txt              # Python dependencies
-└── tests/
-    └── backtest_macd_source.py   # Backtrader strategy, runner & JSON state logger
+└── BackTest/
+    └── BackTestKrakenRsiMacdSource.py   # Backtrader strategy, runner & JSON state logger
+
+Logging & Performance Metrics
+JSON Execution Logs (db_data/)
+Each completed BUY or SELL order appends a structured record to db_data/conditional_trades_eth.json (and paper ledger records when paper mode is used), capturing:
+
+timestamp (UTC/bar timestamp)
+
+action (BUY or SELL)
+
+close (executed price)
+
+rsi (Wilder RSI value at execution)
+
+macd_hist (MACD histogram value at execution)
+
+kraken_fee / fee (commission cost)
+
+Backtest Summary Metrics
+At the end of a Cerebro run, the runner reports:
+
+Starting Capital & Ending Portfolio Value
+
+Cumulative Net Profit ($ and %)
+
+Maximum Drawdown (% and $)
+
+Sharpe Ratio
+
+Trade Statistics: Total completed trades, winning trades, losing trades, and win rate (%)
+
+Long-Term Benefits of This Architecture
+Disciplined Oversold + Momentum Entries: Combining RSI < 30 with a MACD histogram cross-up helps avoid catching a falling knife on the very first oversold tick while still participating when downward momentum begins turning.
+
+Staged Accumulation Over All-In Entries: Splitting entries into 50 ETH tranches reduces single-bar timing risk and allows position sizing to scale with repeated setups.
+
+Explicit Cost & Fee Awareness: Enforcing a 0.24% round-trip clearance threshold prevents frequent low-edge whipsaw trades from eroding returns through trading fees.
+
+Auditable State & Reproducible Runs: Writing trade events to JSON and computing standard risk/return analyzers (SharpeRatio, DrawDown, TradeAnalyzer) makes runs inspectable, comparable across parameter tweaks, and easy to extend toward paper or live execution workflows.
+
+Modular Separation of Concerns: Keeping market data fetching, indicator helpers, and backtrader simulation logic cleanly separated makes it straightforward to swap intervals, test parameter grids, or add unit tests.
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+
+# Verify Kraken OHLC fetch and indicator calculations
+python3 kraken_source.py
+
+# Run Backtrader backtest
+python3 BackTest/BackTestKrakenRsiMacdSource.py
+
